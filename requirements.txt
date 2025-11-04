@@ -1,0 +1,15 @@
+# Requirements for Image Registration using RANSAC
+# Chapter 5: Practical Machine Learning and Image Processing
+
+# Core dependencies
+opencv-python>=4.5.0
+opencv-contrib-python>=4.5.0
+numpy>=1.19.0
+matplotlib>=3.3.0
+
+# Optional: For enhanced visualization
+seaborn>=0.11.0
+scikit-image>=0.18.0
+
+# Optional: For performance profiling
+tqdm>=4.60.0
